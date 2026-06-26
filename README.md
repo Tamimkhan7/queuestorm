@@ -42,7 +42,7 @@ Accepts ticket JSON, returns structured analysis.
 ## Safety Logic
 - Never asks for PIN, OTP, or password
 - Never confirms refunds without authority
-- Post-processing safety checks on every Claude response
+- Post-processing safety checks on every gemini response
 - Fallback response if gemini API fails
 - Prompt injection protection
 
