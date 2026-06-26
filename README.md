@@ -5,7 +5,7 @@ AI-powered support ticket analyzer for digital finance platforms.
 ## Stack
 - Backend: ASP.NET Core 8, SQL Server, Entity Framework Core
 - Frontend: React + Vite
-- AI: Anthropic Claude (claude-sonnet-4-6)
+- AI: GEMINI_API_KEY (gemini-2.5-flash)
 - Auth: Session-based (no JWT)
 - Deploy: Docker + Docker Compose
 
@@ -43,13 +43,13 @@ Accepts ticket JSON, returns structured analysis.
 - Never asks for PIN, OTP, or password
 - Never confirms refunds without authority
 - Post-processing safety checks on every Claude response
-- Fallback response if Claude API fails
+- Fallback response if gemini API fails
 - Prompt injection protection
 
 ## AI Model
-- Model: claude-sonnet-4-6
+- Model: gemini-2.5-flash
 - Why: Fast, accurate, good JSON output, fits 30s timeout
 
 ## Known Limitations
-- Requires ANTHROPIC_API_KEY
+- Requires GEMINI_API_KEY 
 - SQL Server takes ~30s to start; backend auto-retries via EF migrations
